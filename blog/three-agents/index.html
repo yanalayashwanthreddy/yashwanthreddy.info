@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Three AI agents that help me through my workday · Yashwanth Reddy Yanala</title>
+<meta name="description" content="A code reviewer, a pull-request watcher and a daily logger: three small AI agents I set up, and what each one does.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233346ff'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white'%3EYR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>try{var t=localStorage.getItem('yr-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="mono-mark" href="../../index.html" aria-label="Home">YR</a>
+    <div class="nav-links">
+      <a href="../../index.html#work">Work</a>
+      <a href="../../index.html#projects">Projects</a>
+      <a href="../../index.html#agents">Agents</a>
+      <a href="../../index.html#education">Education</a>
+      <a href="../index.html" class="active">Blog</a>
+    </div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <article class="article">
+    <a class="back" href="../index.html">← All posts</a>
+    <p class="meta"><time datetime="2026-12-09">December 9, 2026</time> · 4 min read</p>
+    <h1>Three AI agents that help me through my workday</h1>
+    <p class="dek">A code reviewer, a pull-request watcher and a logger that writes up my day while I'm closing my laptop.</p>
+
+    <div class="prose">
+      <p>I write a lot of code with an AI coding assistant now. The assistant is good at the task in front of it. What it doesn't do on its own is the work around the work: a careful second review before something ships, checking on pull requests, and remembering what I did today. So I gave each of those jobs to its own small agent.</p>
+
+      <h2>Reviewer: the deep code review</h2>
+      <p>Reviewer reads a pull request, a branch or my uncommitted changes and reviews them in passes: intent, correctness, API contracts, security, frontend, tests and deploy risk. It runs the lint, type and test checks for the packages I touched, and it compares against the latest main branch, not my local copy, which is often a few days behind.</p>
+      <p>The rule I care about most is that it has to try to disprove every finding before it reports it. If it can't describe a concrete input that breaks the code, the finding gets dropped. That one rule removed most of the noise I used to get from automated reviews.</p>
+
+      <h2>Watcher: my pull requests</h2>
+      <p>Watcher checks my open pull requests: CI status with the actual failing line, merge conflicts, new review comments and anything that has gone stale. It keeps a snapshot from the last check, so the second time it only tells me what changed. It is read-only on purpose. It suggests the fix and never pushes, comments or merges.</p>
+
+      <h2>Logger: writing up my day</h2>
+      <p>Logger runs on its own every evening at 7. It goes through git activity across all my repositories and worktrees, my pull-request activity and the requests I made to my coding assistant that day, then writes a short Markdown log: what shipped, what I built, what is still uncommitted and what to pick up tomorrow.</p>
+      <blockquote>The uncommitted part turned out to be the most useful. A lot of my work sits in side worktrees for days, and that is exactly the work I forget about.</blockquote>
+
+      <h2>What I learned setting them up</h2>
+      <ul>
+        <li><b>One job per agent.</b> Narrow agents are easier to trust and much easier to fix when they get something wrong.</li>
+        <li><b>Read-only by default.</b> None of them can push or merge. The worst they can do is give me a bad report.</li>
+        <li><b>Say what "done" looks like.</b> Each agent has a fixed report format, so I can skim it in ten seconds.</li>
+        <li><b>Test the scheduled one for real.</b> My first headless run of Logger couldn't read half the folders it needed. I only found out because I ran it once by hand.</li>
+      </ul>
+
+      <h2>And yes, they have a lounge</h2>
+      <p>Because a list of agents is boring, I built them a room. In the <a href="../../lounge/index.html">Agent Lounge</a> they walk to their desks when work comes in and go back to the couch for chips and video games when the queue is empty. Give one a task and watch it get up.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="footer wrap">
+  <span>© 2026 Yashwanth Reddy Yanala</span>
+  <a class="link" href="../index.html">More posts</a>
+</footer>
+<script src="../../assets/site.js"></script>
+</body>
+</html>

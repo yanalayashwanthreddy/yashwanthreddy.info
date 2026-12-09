@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yashwanth Reddy Yanala</title>
+<meta name="description" content="Software engineer in Dallas building AI systems that turn messy real-world input into structured work.">
+<meta property="og:title" content="Yashwanth Reddy Yanala">
+<meta property="og:description" content="Software engineer building AI systems that turn messy real-world input into structured work.">
+<meta property="og:url" content="https://yashwanthreddy.info/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%233346ff'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='white'%3EYR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+<script>try{var t=localStorage.getItem('yr-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="progress" aria-hidden="true"><i id="progress"></i></div>
+
+<nav class="nav" aria-label="Main">
+  <div class="nav-in">
+    <a class="mono-mark" href="#top" aria-label="Home">YR</a>
+    <div class="nav-links">
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#agents">Agents</a>
+      <a href="#education">Education</a>
+      <a href="blog/index.html">Blog</a>
+    </div>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch light or dark theme">
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1"/></svg>
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <canvas class="dots" id="dots" aria-hidden="true"></canvas>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="pulse"></span>Software Engineer · Dallas, TX</p>
+      <h1 class="name" aria-label="Yashwanth Reddy Yanala"><span class="line">Yashwanth</span> <span class="line">Reddy Yanala</span></h1>
+      <p class="lead">I build AI systems that turn messy real-world input into structured work people can act on. Right now that means teaching software to read customer emails and write the quote.</p>
+      <div class="cta">
+        <a class="btn primary" href="#work">See my work</a>
+        <a class="btn" href="blog/index.html">Read the blog</a>
+      </div>
+      <ul class="facts">
+        <li><b>4+</b> years shipping software</li>
+        <li><b>LLMs</b> in production</li>
+        <li><b>MA</b> Webster University</li>
+      </ul>
+    </div>
+
+    <figure class="parser spot" id="parser" aria-label="Animated demo: an email request for quote is parsed into line items">
+      <div class="win-bar"><i></i><i></i><i></i><span>rfq-parser · live demo</span></div>
+      <div class="mail">
+        <div class="mail-head">
+          <div class="avatar" id="pAvatar">D</div>
+          <div class="mail-meta"><b id="pFrom">Dana Ortiz</b><span id="pSubj">RFQ</span></div>
+        </div>
+        <div class="mail-body" id="pBody"></div>
+      </div>
+      <div class="parsed">
+        <div class="parsed-head"><span>Extracted lines</span><span class="status" id="pStatus">Reading…</span></div>
+        <table>
+          <thead><tr><th>Qty</th><th>Item</th><th>Spec</th><th>Match</th></tr></thead>
+          <tbody id="pRows"></tbody>
+        </table>
+      </div>
+      <div class="parser-foot">
+        <span class="hint">Sample emails, made up for the demo</span>
+        <button class="btn small" id="pNext" type="button">Next email →</button>
+      </div>
+    </figure>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track">
+    <span>Python</span><span>FastAPI</span><span>LLMs</span><span>React</span><span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span><span>RAG</span><span>Docker</span><span>Kubernetes</span><span>Azure</span><span>GitHub Actions</span><span>Kafka</span><span>Spring Boot</span><span>AI agents</span>
+    <span>Python</span><span>FastAPI</span><span>LLMs</span><span>React</span><span>TypeScript</span><span>Next.js</span><span>PostgreSQL</span><span>RAG</span><span>Docker</span><span>Kubernetes</span><span>Azure</span><span>GitHub Actions</span><span>Kafka</span><span>Spring Boot</span><span>AI agents</span>
+  </div>
+</div>
+
+<main>
+  <section class="section wrap" id="about">
+    <div class="sec-head reveal">
+      <p class="kicker">About</p>
+      <h2>Full-stack engineer with an AI habit.</h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>I've spent the last four years building production software across startups and enterprises, from GenAI document assistants to real-time fraud detection. I'm happiest at the point where a language model meets a real business process and has to be right.</p>
+        <p>Day to day I work across Python and FastAPI on the backend, React and TypeScript on the front, and the CI/CD and cloud plumbing that gets it all to production. I also lean hard on AI coding agents, and I build my own to review code, watch pull requests and write up my day.</p>
+      </div>
+      <aside class="now-card spot reveal">
+        <p class="kicker">Now</p>
+        <p class="now-title">Software Engineer at <b>First Distributors</b></p>
+        <p class="now-sub">Building the AI platform that turns quote-request emails into priced quotations.</p>
+        <a class="link" href="#work">What I work on →</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section wrap" id="work">
+    <div class="sec-head reveal">
+      <p class="kicker">Experience</p>
+      <h2>Where I've worked</h2>
+      <p class="sec-sub">Pick a skill to see where I used it.</p>
+    </div>
+
+    <div class="chips reveal" id="chips" role="group" aria-label="Filter by skill">
+      <button class="chip on" data-skill="all" type="button" aria-pressed="true">All</button>
+      <button class="chip" data-skill="python" type="button" aria-pressed="false">Python</button>
+      <button class="chip" data-skill="fastapi" type="button" aria-pressed="false">FastAPI</button>
+      <button class="chip" data-skill="llm" type="button" aria-pressed="false">LLMs</button>
+      <button class="chip" data-skill="react" type="button" aria-pressed="false">React</button>
+      <button class="chip" data-skill="typescript" type="button" aria-pressed="false">TypeScript</button>
+      <button class="chip" data-skill="nextjs" type="button" aria-pressed="false">Next.js</button>
+      <button class="chip" data-skill="postgres" type="button" aria-pressed="false">PostgreSQL</button>
+      <button class="chip" data-skill="vector" type="button" aria-pressed="false">Vector search</button>
+      <button class="chip" data-skill="docker" type="button" aria-pressed="false">Docker</button>
+      <button class="chip" data-skill="kubernetes" type="button" aria-pressed="false">Kubernetes</button>
+      <button class="chip" data-skill="cloud" type="button" aria-pressed="false">Azure / OCI</button>
+      <button class="chip" data-skill="cicd" type="button" aria-pressed="false">CI/CD</button>
+      <button class="chip" data-skill="java" type="button" aria-pressed="false">Java / Spring</button>
+      <button class="chip" data-skill="kafka" type="button" aria-pressed="false">Kafka</button>
+    </div>
+
+    <ol class="timeline" id="timeline">
+      <li class="job spot reveal filterable" data-skills="python fastapi llm react typescript postgres docker cloud cicd">
+        <div class="job-when"><span class="now-dot"></span>Now</div>
+        <div class="job-body">
+          <h3>Software Engineer</h3>
+          <p class="org">First Distributors</p>
+          <p class="job-sum">Building an AI platform that reads customer quote requests and turns them into priced quotations for the inside sales team.</p>
+          <ul class="tags">
+            <li data-skill="python">Python</li><li data-skill="fastapi">FastAPI</li><li data-skill="llm">LLMs</li>
+            <li data-skill="react">React</li><li data-skill="typescript">TypeScript</li><li data-skill="postgres">PostgreSQL</li>
+            <li data-skill="cloud">Azure</li><li data-skill="docker">Docker</li><li data-skill="cicd">GitHub Actions</li>
+          </ul>
+          <button class="more" type="button" aria-expanded="true" aria-controls="job-fd">Hide details</button>
+          <ul class="bullets" id="job-fd">
+            <li>Building the pipeline that reads request-for-quote emails and attachments, classifies them and extracts every line item with an LLM, so reps start from a draft quote instead of a blank one.</li>
+            <li>Improving the catalog matcher that maps free-text items (sizes, schedules, grades, pressure classes) to the right product, measured against a golden set of real requests.</li>
+            <li>Shipping React and TypeScript features for inside sales: a dashboard of open quotes and deadlines, a quote grid that shows where each price came from, vendor outreach, and restoring deleted lines.</li>
+            <li>Building FastAPI services on PostgreSQL with Alembic migrations, deployed to Azure Container Apps through GitHub Actions.</li>
+            <li>Built the public landing page and Microsoft single sign-on for the customer-facing app.</li>
+            <li>Working daily with AI coding agents, including my own agents for code review, pull-request monitoring and daily work logs.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="job spot reveal filterable" data-skills="python fastapi llm react vector java kafka docker cloud cicd">
+        <div class="job-when">Aug 2022 – Jul 2023</div>
+        <div class="job-body">
+          <h3>Software Engineer</h3>
+          <p class="org">Tata Elxsi</p>
+          <p class="job-sum">Built an enterprise GenAI document assistant and a real-time fraud detection system.</p>
+          <ul class="tags">
+            <li data-skill="python">Python</li><li data-skill="fastapi">FastAPI</li><li data-skill="llm">Cohere LLMs</li>
+            <li data-skill="react">React</li><li data-skill="vector">Oracle Vector DB</li><li data-skill="java">Spring Boot</li>
+            <li data-skill="kafka">Kafka</li><li data-skill="docker">Docker</li><li data-skill="cicd">Jenkins</li><li data-skill="cloud">OCI</li>
+          </ul>
+          <button class="more" type="button" aria-expanded="false" aria-controls="job-te">Show details</button>
+          <ul class="bullets" id="job-te" hidden>
+            <li>Built an AI document assistant with GenAI, FastAPI, React and Oracle Vector DB that resolved 95%+ of queries and cut manual lookup time by 60%.</li>
+            <li>Integrated custom NLP embeddings and Cohere's LLM APIs, improving the semantic relevance of retrieved results by over 40%.</li>
+            <li>Engineered a One-Class SVM fraud detection system with Spring Boot and Kafka for real-time anomaly ingestion, reducing incident response time by 35%.</li>
+            <li>Designed secure, role-based REST APIs for config retrieval, removing 95% of manual interventions and cutting rollout errors by over 40%.</li>
+            <li>Containerized microservices with Docker and deployed through Jenkins CI/CD on OCI, raising release frequency by 50%.</li>
+            <li>Ran peer code reviews and knowledge-sharing sessions on microservices, React and Oracle SQL to speed up onboarding.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="section wrap" id="projects">
+    <div class="sec-head reveal">
+      <p class="kicker">Projects</p>
+      <h2>Things I've built</h2>
+    </div>
+    <div class="projects">
+      <article class="proj spot reveal filterable" data-skills="python fastapi llm react nextjs vector docker kubernetes cicd">
+        <div class="proj-art art-search" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+        <h3>Query Mind</h3>
+        <p>Semantic search over 2.6 million research papers. A FastAPI backend answers in under a second, and custom embeddings with LLaMA improved retrieval precision by over 40%.</p>
+        <ul class="tags">
+          <li data-skill="llm">RAG</li><li data-skill="python">Python</li><li data-skill="fastapi">FastAPI</li><li data-skill="nextjs">Next.js</li><li data-skill="kubernetes">Kubernetes</li>
+        </ul>
+      </article>
+      <article class="proj spot reveal filterable" data-skills="python llm">
+        <div class="proj-art art-inbox" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h3>RFQ Inbox Parser</h3>
+        <p>Classifies inbound emails, pulls out self-contained line items and matches them to a product catalog. It replays recorded runs, so the demo works without an API key.</p>
+        <ul class="tags"><li data-skill="llm">LLMs</li><li>Parsing</li><li>Catalog matching</li></ul>
+        <a class="link" href="https://github.com/yanalayashwanthreddy/ridgeline-rfq-inbox" target="_blank" rel="noopener">View on GitHub →</a>
+      </article>
+      <article class="proj spot reveal filterable" data-skills="llm">
+        <div class="proj-art art-lounge" aria-hidden="true"><span></span><span></span><span></span></div>
+        <h3>Agent Lounge</h3>
+        <p>A pixel-art room for my three AI agents. They walk to their desks when work comes in and go back to the couch for chips and video games when the queue is empty.</p>
+        <ul class="tags"><li data-skill="llm">AI agents</li><li>Canvas</li><li>JavaScript</li></ul>
+        <a class="link" href="lounge/index.html">Open the lounge →</a>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="agents">
+    <div class="sec-head reveal">
+      <p class="kicker">Live</p>
+      <h2>Meet my agents</h2>
+      <p class="sec-sub">Reviewer, Watcher and Logger help me through the workday. Give them a task and watch them get up off the couch.</p>
+    </div>
+    <div class="lounge-frame reveal">
+      <iframe src="lounge/index.html" title="Agent Lounge" loading="lazy"></iframe>
+    </div>
+    <p class="center"><a class="link" href="lounge/index.html">Open full screen →</a></p>
+  </section>
+
+  <section class="section wrap" id="education">
+    <div class="sec-head reveal">
+      <p class="kicker">Education</p>
+      <h2>Where I studied</h2>
+    </div>
+    <div class="edu">
+      <article class="edu-card spot reveal">
+        <p class="edu-when">Aug 2023 – Aug 2025</p>
+        <h3>Webster University</h3>
+        <p>Master of Arts, Information Technology Services Administration and Management</p>
+        <p class="edu-meta"><span>Saint Louis, MO</span><span class="gpa">GPA 3.72</span></p>
+      </article>
+      <article class="edu-card spot reveal">
+        <p class="edu-when">Aug 2018 – Aug 2022</p>
+        <h3>Vignana Bharathi Institute of Technology</h3>
+        <p>Bachelor's in Computer Science and Engineering</p>
+        <p class="edu-meta"><span>Hyderabad, India</span></p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section wrap" id="writing">
+    <div class="sec-head reveal">
+      <p class="kicker">Blog</p>
+      <h2>Latest writing</h2>
+    </div>
+    <a class="post-row spot reveal" href="blog/three-agents/index.html">
+      <time datetime="2026-12-09">Dec 9, 2026</time>
+      <span class="post-title">Three AI agents that help me through my workday</span>
+      <span class="post-arrow" aria-hidden="true">→</span>
+    </a>
+    <p class="center"><a class="link" href="blog/index.html">All posts →</a></p>
+  </section>
+
+  <section class="section wrap contact reveal" id="contact">
+    <p class="kicker">Contact</p>
+    <h2 class="big">Let's build something.</h2>
+    <div class="contact-row">
+      <span class="email" id="email">yashwanthreddy6116@gmail.com</span>
+      <button class="btn primary" id="copyEmail" type="button">Copy email</button>
+      <a class="btn" href="https://github.com/yanalayashwanthreddy" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer wrap">
+  <span>© 2026 Yashwanth Reddy Yanala</span>
+  <span>Built by hand, with a little help from my agents.</span>
+</footer>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
